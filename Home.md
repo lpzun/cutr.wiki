@@ -1,5 +1,5 @@
 ## Introduction
-Welcome to the cutr wiki!
+CUTR “=” **C**oncolic **U**nbounded-**T**hread **R**eachability analysis.
 
 ## Get Started
 

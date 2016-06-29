@@ -1,5 +1,5 @@
 ## Introduction
-CUTR “=” **C**oncolic **U**nbounded-**T**hread **R**eachability analysis.
+CUTR (**C**oncolic **U**nbounded-**T**hread **R**eachability analysis) is a tool accelerating explicit-state backward search algorithms for systems of arbitrarily many finite-state threads.
 
 ## Get Started
 

@@ -8,6 +8,10 @@ CUTR (**C**oncolic **U**nbounded-**T**hread **R**eachability analysis) is a tool
 
 **REMARK**: `master` is the official branch and all new contributions including bugfixes are added to `master` directly. A new branch `stable` that contains only stable commits is coming soon.
 
+Assuming you have downloaded [CUTR](https://github.com/lpzun/cutr), then 
+
+>    make
+
 ## Contribute
 [Peizun Liu](https://github.com/lpzun) and [Thomas Wahl] (http://www.ccs.neu.edu/home/wahl/) are the main contributors. Peizun Liu is the main developer. 
 
